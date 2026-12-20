@@ -1,0 +1,36 @@
+{
+    "name": "VeerSwapAddressValidator",
+    "description": "Offline multi-chain crypto address and destination-tag/memo validation helper for checkout and payout event tracking.",
+    "version": "1.0.0",
+    "theme": false,
+    "require": {
+        "matomo": ">=5.0.0-b1,<6.0.0-b1",
+        "php": ">=8.0.0"
+    },
+    "authors": [
+        {
+            "name": "VeerSwap",
+            "email": "support@veerswap.com",
+            "homepage": "https://veerswap.com/"
+        }
+    ],
+    "support": {
+        "email": "support@veerswap.com",
+        "issues": "https://github.com/naonao7k7k-cloud/VeerSwapAddressValidator/issues",
+        "source": "https://github.com/naonao7k7k-cloud/VeerSwapAddressValidator",
+        "docs": "https://veerswap.com/openapi.json"
+    },
+    "homepage": "https://veerswap.com/",
+    "license": "MIT",
+    "keywords": [
+        "crypto",
+        "blockchain",
+        "address-validation",
+        "memo",
+        "security",
+        "web3"
+    ],
+    "category": "security",
+    "wordpress-compatible": false,
+    "onpremise-compatible": true
+}
